@@ -19,6 +19,11 @@ target("test_Matrix2f")
     add_deps("MiniMath")
     add_files("tests/test_Matrix2f.cpp")
 
+target("test_Vector3f")
+    set_kind("binary")
+    add_deps("MiniMath")
+    add_files("tests/test_Vector3f.cpp")
+
 --
 -- If you want to known more usage about xmake, please see https://xmake.io
 --

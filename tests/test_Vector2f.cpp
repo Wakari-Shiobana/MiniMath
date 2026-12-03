@@ -2,13 +2,14 @@
 
 int main(){
     float x, y;
+
     std::cout << "v.x = ";
     std::cin >> x;
+
     std::cout << "v.y = ";
     std::cin >> y;
 
     Vector2f v(x, y);
-
     std::cout << "v = " << v << std::endl;
     
     std::cout << "v.length() = " << v.length() << std::endl;

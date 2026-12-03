@@ -7,7 +7,7 @@ Vector2f::Vector2f(float x, float y): x(x), y(y) {}
 Vector2f::~Vector2f() {}
 
 float Vector2f::length() const{
-    return std::sqrt(x * x + y * y);
+    return std::sqrt((*this) * (*this));
 }
 
 Vector2f Vector2f::operator-() const{
@@ -22,6 +22,10 @@ Vector2f Vector2f::operator-(const Vector2f& other) const{
     return Vector2f(x - other.x, y - other.y);
 }
 
+float Vector2f::operator*(const Vector2f& other) const{
+    return x * other.x + y * other.y;
+}
+
 Vector2f Vector2f::operator*(float scalar) const{
     return Vector2f(x * scalar, y * scalar);
 }
@@ -31,10 +35,6 @@ Vector2f Vector2f::operator/(float scalar) const{
         throw std::invalid_argument("Divisor cannot be zero.");
 
     return Vector2f(x / scalar, y / scalar);
-}
-
-float Vector2f::operator*(const Vector2f& other) const{
-    return x * other.x + y * other.y;
 }
 
 bool Vector2f::operator==(const Vector2f& other) const{

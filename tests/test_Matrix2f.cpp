@@ -3,20 +3,19 @@
 int main(){
     float row0x, row0y, row1x, row1y;
 
-    std::cout << "row0.x = ";
+    std::cout << "M.row0.x = ";
     std::cin >> row0x;
 
-    std::cout << "row0.y = ";
+    std::cout << "M.row0.y = ";
     std::cin >> row0y;
 
-    std::cout << "row1.x = ";
+    std::cout << "M.row1.x = ";
     std::cin >> row1x;
 
-    std::cout << "row1.y = ";
+    std::cout << "M.row1.y = ";
     std::cin >> row1y;
 
     Matrix2f M(Vector2f(row0x, row0y), Vector2f(row1x, row1y));
-
     std::cout << "M = " << M << std::endl;
 
     std::cout << "M.det() = "<< M.det() << std::endl;

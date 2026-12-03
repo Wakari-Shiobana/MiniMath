@@ -51,7 +51,7 @@ Matrix2f Matrix2f::operator*(float scalar) const{
 
 Matrix2f Matrix2f::operator/(float scalar) const{
     if(scalar == 0.0f)
-        throw std::invalid_argument("Divisor cannot be zero");
+        throw std::invalid_argument("Divisor cannot be zero.");
 
     return Matrix2f(row0 / scalar, row1 / scalar);
 }
