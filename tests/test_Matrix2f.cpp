@@ -39,6 +39,12 @@ int main(){
     std::cout << "scalar = " << scalar << std::endl;
     std::cout << "M * scalar = " << M * scalar << std::endl;
     std::cout << "M / scalar = " << M / scalar << std::endl;
+    std::cout << "scalar * M = " << scalar * M << std::endl;
+
+    Vector2f v(1.0f, 1.0f);
+    std::cout << "v = " << v << std::endl;
+    std::cout << "M * v = " << M * v << std::endl;
+    std::cout << "v * M = " << v * M << std::endl;
 
     try{
         std::cout << "Now try to divide 0.0f.\n";

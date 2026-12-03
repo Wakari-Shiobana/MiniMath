@@ -21,6 +21,7 @@ class Vector3f{
 
         Vector3f operator*(float scalar) const;
         Vector3f operator/(float scalar) const;
+        friend Vector3f operator*(float scalal, const Vector3f& v);
 
         bool operator==(const Vector3f& other) const;
         bool operator!=(const Vector3f& other) const;

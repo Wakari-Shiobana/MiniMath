@@ -29,6 +29,7 @@ int main(){
     std::cout << "scalar = " << scalar << std::endl;
     std::cout << "v * scalar = " << v * scalar << std::endl;
     std::cout << "v / scalar = " << v / scalar << std::endl;
+    std::cout << "scalar * v = " << scalar * v << std::endl;
 
     try{
         std::cout << "Now try to divide 0.0f.\n";

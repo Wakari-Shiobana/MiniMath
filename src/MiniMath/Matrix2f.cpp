@@ -56,6 +56,18 @@ Matrix2f Matrix2f::operator/(float scalar) const{
     return Matrix2f(row0 / scalar, row1 / scalar);
 }
 
+Matrix2f operator*(float scalar, const Matrix2f& M){
+    return Matrix2f(scalar * M.row0, scalar * M.row1);
+}
+
+Vector2f Matrix2f::operator*(const Vector2f& v) const{
+    return Vector2f(row0 * v, row1 * v);
+}
+
+Vector2f operator*(const Vector2f& v, const Matrix2f& M){
+    return Vector2f(v.x * M.row0.x + v.y * M.row1.x, v.x * M.row0.y + v.y * M.row1.y);
+}
+
 bool Matrix2f::operator==(const Matrix2f& other) const{
     return row0 == other.row0 && row1 == other.row1;
 }

@@ -37,6 +37,10 @@ Vector2f Vector2f::operator/(float scalar) const{
     return Vector2f(x / scalar, y / scalar);
 }
 
+Vector2f operator*(float scalar, const Vector2f& v){
+    return Vector2f(scalar * v.x, scalar * v.y);
+}
+
 bool Vector2f::operator==(const Vector2f& other) const{
     return x == other.x && y == other.y;
 }

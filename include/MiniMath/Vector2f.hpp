@@ -20,6 +20,7 @@ class Vector2f{
 
         Vector2f operator*(float scalar) const;
         Vector2f operator/(float scalar) const;
+        friend Vector2f operator*(float scalar, const Vector2f& v);
 
         bool operator==(const Vector2f& other) const;
         bool operator!=(const Vector2f& other) const;

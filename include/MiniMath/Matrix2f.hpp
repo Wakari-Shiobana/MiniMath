@@ -22,6 +22,10 @@ class Matrix2f{
 
         Matrix2f operator*(float scalar) const;
         Matrix2f operator/(float scalar) const;
+        friend Matrix2f operator*(float scalar, const Matrix2f& M);
+
+        Vector2f operator*(const Vector2f& v) const;
+        friend Vector2f operator*(const Vector2f& v, const Matrix2f& M);
 
         bool operator==(const Matrix2f& other) const;
         bool operator!=(const Matrix2f& other) const;

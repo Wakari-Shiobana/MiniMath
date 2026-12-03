@@ -26,6 +26,7 @@ int main(){
     std::cout << "scalar = " << scalar << std::endl;
     std::cout << "v * scalar = " << v * scalar << std::endl;
     std::cout << "v / scalar = " << v / scalar << std::endl;
+    std::cout << "scalar * v = " << scalar * v << std::endl;
 
     try{
         std::cout << "Now try to devide 0.0f.\n";
@@ -34,6 +35,6 @@ int main(){
     catch(const std::invalid_argument& e){
         std::cerr << "Error: " << e.what() << std::endl;
     }
-    
+
     return 0;
 }
